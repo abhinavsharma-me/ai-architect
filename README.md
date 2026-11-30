@@ -12,6 +12,7 @@ While I am learning to become a Principal AI Architect, I am also building Vendo
 [Day 3](/notes/day-003.md)
 [Day 4](/notes/day-004.md)
 [Day 5](/notes/day-005.md)
+[Day 6](/notes/day-006.md)
 
 more to come soon!
 
