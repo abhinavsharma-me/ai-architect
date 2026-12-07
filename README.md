@@ -7,6 +7,10 @@ I am sharing what I learn while going from the fundamentals to advanced enterpri
 While I am learning to become a Principal AI Architect, I am also building Vendorguard, You may refer [here](https://github.com/abhinavsharma-me/vendorguard)
 
 ## Find the things here
+
+You can download and read the book as well, Get it [here](https://github.com/abhinavsharma-me/ai-architect/blob/571c70955c4d9b99462d02c77bfca3a97b0193c2/Principal-AI-Architect-Complete-Book-2.pdf)
+
+
 [Day 1](/notes/day-001.md)
 [Day 2](/notes/day-002.md)
 [Day 3](/notes/day-003.md)
@@ -119,6 +123,7 @@ While I am learning to become a Principal AI Architect, I am also building Vendo
 [Day 110](/notes/day-110.md)
 
 more to come soon!
+
 
 ## What I am learning
 
